@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Large files
+*.pkl
+*.pickle
+
+# Streamlit cache
+.streamlit/
+
+# macOS junk
+.DS_Store

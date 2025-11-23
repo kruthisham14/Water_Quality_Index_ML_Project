@@ -1,0 +1,8 @@
+Model,Accuracy,F1 Weighted,F1 (Poor Class)
+XGBoost,0.99,0.99,0.90
+Random Forest,0.97,0.97,0.80
+Decision Tree,0.97,0.97,0.74
+Logistic Regression,0.92,0.92,0.29
+SVM (RBF Kernel),0.92,0.92,0.52
+KNN (k=5),0.87,0.87,0.61
+Naive Bayes,0.70,0.71,0.10
